@@ -102,4 +102,3 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
     ├── Sprint 1
     ├── Sprint 2
     └── Sprint 3
-```
