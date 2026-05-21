@@ -69,8 +69,7 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 │   ├── Requisitos
 │   │   ├── Requisitos Funcionais
 │   │   └── Requisitos Não Funcionais
-│   ├── Guia de Uso 
-│   └── Principais Funcionalidades
+│   └── Guia de Uso 
 │
 ├── 🏗️ Documentação da Arquitetura
 │   ├── Modelagem de Dados
