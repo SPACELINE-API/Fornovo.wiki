@@ -1,7 +1,3 @@
-[🏠 Home](../../wiki) · [📄 Documentação do Produto](../produto) · **Sobre**
-
----
-
 # 📄 Sistema Fornovo
 
 > API de automação para geração de memoriais de cálculo, relatórios de conformidade NBR e especificações técnicas — eliminando o trabalho manual repetitivo e reduzindo erros em projetos de engenharia.
@@ -109,7 +105,3 @@ Para deixar claro o escopo real do sistema:
 - Não substitui a análise crítica do engenheiro
 - Não substitui assinatura de responsabilidade técnica
 - Não integra diretamente com softwares CAD ou BIM
-
----
-
-➡️ [Principais Funcionalidades](./principais-funcionalidades.md)
