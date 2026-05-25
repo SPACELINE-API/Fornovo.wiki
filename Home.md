@@ -74,15 +74,13 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 ├── 🏗️ Documentação da Arquitetura
 │   ├── Modelagem de Dados
 │   │   ├── Diagrama (DER)
-│   │   ├── Descrição das Tabelas
-│   │   └── Relacionamentos Resumidos
-│   ├── Arquitetura do Sistema
-│   │   ├── Visão Geral
-│   │   ├── Componentes do Sistema
-│   │   ├── Fluxo de Dados
-│   │   ├── Funcionamento na Prática
-│   │   └── Stack Tecnológica
-│   └── Documentação das Rotas
+│   │   └── Descrição das Tabelas
+│   └── Arquitetura do Sistema
+│       ├── Visão Geral
+│       ├── Componentes do Sistema
+│       ├── Fluxo de Dados
+│       ├── Funcionamento na Prática
+│       └── Stack Tecnológica
 │
 ├── ⚙️ Processo de Desenvolvimento
 │   ├── Metodologia Ágil (Scrum)
