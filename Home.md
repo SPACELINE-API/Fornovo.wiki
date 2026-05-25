@@ -54,7 +54,7 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 🆕 | Novo no projeto | [Contexto do Projeto](url)
 🔍 | Quer entender a arquitetura | [Visão Geral do Sistema](url)
 💻 | Vai contribuir com código | [Fluxo de Desenvolvimento](url)
-🔌 | Precisa consumir a API | [Guia de Uso](url) · [Rotas](url)
+🔌 | Precisa consumir a API | [Guia de Uso](url)
 
 
 <hr>
