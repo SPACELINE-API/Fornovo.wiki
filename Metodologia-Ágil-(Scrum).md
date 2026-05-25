@@ -1,4 +1,4 @@
-# 📌 Metodologia Ágil — Scrum
+# 📌 Metodologia Ágil (Scrum)
 
 > Documentação da metodologia ágil utilizada pela equipe Spaceline para gerenciamento do desenvolvimento do sistema, organização das entregas incrementais e melhoria contínua do processo de trabalho.
 
@@ -62,7 +62,7 @@ Indicado para desenvolvimentos de software onde os requisitos mudam com certa fr
 | Reunião Semanal | Reunião semanal (~1h) para alinhar o progresso da Sprint. |
 | Sprint Review | Apresentação do que foi desenvolvido + coleta de feedback. |
 | Sprint Retrospective | Reflexão sobre o processo e definição de melhorias para a próxima Sprint. |
----
+
 
 ## 🛠️ Ferramentas de Gestão
 
@@ -93,7 +93,6 @@ Indicado para desenvolvimentos de software onde os requisitos mudam com certa fr
 ** **Integração com GitHub:** notificações automáticas de commits, pull requests, merges.
 ** **Registro de discussões:** histórico de decisões técnicas, alinhamentos e acompanhamento de atividades.
 
----
 
 ## 🔄 Fluxo de Trabalho – Passo a Passo
 
