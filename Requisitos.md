@@ -1,5 +1,3 @@
-# 📋 Requisitos do Sistema
-
 > Levantamento dos requisitos funcionais e não funcionais que orientam o desenvolvimento do sistema de automação de documentações técnicas do Exército — Guarnição de Caçapava.
 
 
