@@ -1,5 +1,3 @@
-# 🏗️ Arquitetura do Sistema
-
 > Documentação dos componentes, fluxo de dados e funcionamento na prática do sistema de automação de memoriais de cálculo. Toda a infraestrutura opera localmente, sem dependência de serviços externos ou cloud.
 
 
