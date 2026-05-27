@@ -10,9 +10,9 @@
 **📄 Documentação do Produto**
 
 * [Sobre nosso Produto](./Sobre-nosso-Produto)
-* [Contexto do Projeto](./Sobre-nosso-Produto#contexto-do-projeto)
-* [Principais Funcionalidades](./Sobre-nosso-Produto#principais-funcionalidades)
-* [Backlog do Produto](./Sobre-nosso-Produto#backlog-do-produto)
+  * [Contexto do Projeto](./Sobre-nosso-Produto#contexto-do-projeto)
+  * [Principais Funcionalidades](./Sobre-nosso-Produto#principais-funcionalidades)
+  * [Backlog do Produto](./Sobre-nosso-Produto#backlog-do-produto)
 
 
 **ℹ️ Requisitos**
@@ -46,5 +46,5 @@
 
 **⚙️ Processo de Desenvolvimento**
 
-* [Metodologia Ágil — Scrum](./Metodologia-Ágil-Scrum)
+* [Metodologia Ágil - Scrum](https://github.com/SPACELINE-API/Fornovo/wiki/Metodologia-Ágil-(Scrum))
 * [Fluxo de Desenvolvimento](./Fluxo-de-Desenvolvimento)
