@@ -1,5 +1,3 @@
-# 📌 Metodologia Ágil (Scrum)
-
 > Documentação da metodologia ágil utilizada pela equipe Spaceline para gerenciamento do desenvolvimento do sistema, organização das entregas incrementais e melhoria contínua do processo de trabalho.
 
 
