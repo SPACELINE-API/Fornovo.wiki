@@ -35,7 +35,7 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 
 <h3>🏗️ Documentação da Arquitetura</h3>
 <p><strong>Como foi construído.</strong> Modelagem de dados, componentes do sistema, fluxo de informação e referência completa das rotas da API.</p>
-<p><code>Diagrama DER</code> · <code>Arquitetura do Sistema</code> · <code>Fluxo de Dados</code> · <code>Stack Tecnológica</code> · <code>Rotas</code></p>
+<p><code>Diagrama DER</code> · <code>Arquitetura do Sistema</code> · <code>Fluxo de Dados</code> · <code>Stack Tecnológica</code> </p>
 
 <h3>⚙️ Processo de Desenvolvimento</h3>
 <p><strong>Como o time trabalha.</strong> Metodologia ágil adotada, padrão de branches, commits, pull requests e boas práticas de código.</p>
