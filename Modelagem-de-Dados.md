@@ -1,6 +1,3 @@
-
-# 🗄️ Modelagem de Dados
-
 > Documentação do esquema do banco de dados relacional (PostgreSQL) utilizado pelo sistema de automação de memoriais de cálculo. Armazena projetos, arquivos CAD, dados de levantamento, normas NBR, especificações técnicas e relatórios de conformidade gerados.
 
 
