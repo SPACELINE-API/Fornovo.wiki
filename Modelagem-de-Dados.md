@@ -2,7 +2,7 @@
 
 
 
-## 1. Diagrama — Modelo Lógico
+## 1. Diagrama - Modelo Lógico
 
 
 <p align="center">
