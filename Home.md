@@ -42,18 +42,14 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 <p><code>Scrum</code> · <code>Estratégia de Branches</code> · <code>Padrão de Commits</code> · <code>Pull Requests</code> · <code>Boas Práticas</code></p>
 
 
-<h3>📊 Relatório de Entregas</h3>
-<p><strong>O que foi entregue.</strong> Objetivos, funcionalidades, resultados e métricas do time por sprint.</p>
-<p><code>Sprint 1</code> · <code>Sprint 2</code> · <code>Sprint 3</code></p>
-
 <hr>
 <h2>Por onde começar?</h2>
 
   | Se você é... | Comece por aqui
 -- | -- | --
-🆕 | Novo no projeto | [Contexto do Projeto](url)
-🔍 | Quer entender a arquitetura | [Visão Geral do Sistema](url)
-💻 | Vai contribuir com código | [Fluxo de Desenvolvimento](url)
+🆕 | Novo no projeto | [Contexto do Projeto](https://github.com/SPACELINE-API/Fornovo/wiki/Sobre-nosso-Produto)
+🔍 | Quer entender a arquitetura | [Visão Geral do Sistema](https://github.com/SPACELINE-API/Fornovo/wiki/Arquitetura-do-Sistema)
+💻 | Vai contribuir com código | [Fluxo de Desenvolvimento](https://github.com/SPACELINE-API/Fornovo/wiki/Fluxo-de-Desenvolvimento)
 🔌 | Precisa consumir a API | [Guia de Uso](url)
 
 
@@ -82,21 +78,16 @@ Como resultado, a solução contribui para otimizar o tempo de execução das at
 │       ├── Funcionamento na Prática
 │       └── Stack Tecnológica
 │
-├── ⚙️ Processo de Desenvolvimento
-│   ├── Metodologia Ágil (Scrum)
-│   │   ├── Sobre a Metodologia
-│   │   ├── Papéis, Artefatos e Eventos
-│   │   ├── Ferramentas de Gestão
-│   │   └── Fluxo de Trabalho
-│   └── Fluxo de Desenvolvimento
-│       ├── Estratégia de Branches
-│       ├── Nomenclatura de Branches
-│       ├── Padrão de Commits
-│       ├── Pull Requests
-│       ├── Fluxo Completo
-│       └── Boas Práticas
-│
-└── 📊 Relatório de Entregas
-    ├── Sprint 1
-    ├── Sprint 2
-    └── Sprint 3
+└── ⚙️ Processo de Desenvolvimento
+    ├── Metodologia Ágil (Scrum)
+    │   ├── Sobre a Metodologia
+    │   ├── Papéis, Artefatos e Eventos
+    │   ├── Ferramentas de Gestão
+    │   └── Fluxo de Trabalho
+    └── Fluxo de Desenvolvimento
+        ├── Estratégia de Branches
+        ├── Nomenclatura de Branches
+        ├── Padrão de Commits
+        ├── Pull Requests
+        ├── Fluxo Completo
+        └── Boas Práticas
