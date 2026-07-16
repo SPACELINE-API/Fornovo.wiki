@@ -39,7 +39,8 @@ O Manual do Usuário está disponível no arquivo abaixo:
 
 **Arquivo:**
 
-* 📎 [[Manual do Usuário.pdf](https://github.com/user-attachments/files/30092789/Manual.do.Usuario.1.pdf)](https://github.com/user-attachments/files/30092789/Manual.do.Usuario.1.pdf)
+* 📎[Manual do Usuário](https://github.com/user-attachments/files/30092881/Manual.do.Usuario.1.pdf)
+
 
 
 
